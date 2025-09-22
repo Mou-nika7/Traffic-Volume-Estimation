@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traffic Volume Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>Traffic volume estimation</h1>
+    <p>Estimated Traffic Volume: {{ prediction }}</p>
+    <a href="{{ url_for('index') }}">Back to estimation</a>
+</body>
+</html>
+

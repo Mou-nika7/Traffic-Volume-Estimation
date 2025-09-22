@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traffic Volume Estimation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <h1>Traffic Volume Estimation</h1>
+    <form method="POST">
+        <label>Holiday:</label>
+        <select name="holiday">
+            <option value="0">No</option>
+            <option value="1">Yes</option>
+        </select><br>
+        <label>Temperature:</label>
+        <input type="number" step="0.1" name="temp" required><br>
+        <label>Rain (mm):</label>
+        <input type="number" step="0.1" name="rain" required><br>
+        <label>Snow (mm):</label>
+        <input type="number" step="0.1" name="snow" required><br>
+        <label>Weather:</label>
+        <select name="weather">
+            <option value="Clear">Clear</option>
+            <option value="Clouds">Clouds</option>
+            <option value="Rain">Rain</option>
+        </select><br>
+        <label>Time (hh:mm:ss):</label>
+        <input type="time" name="time" required><br>
+        <input type="submit" value="Estimate">
+    </form>
+</body>
+</html>
